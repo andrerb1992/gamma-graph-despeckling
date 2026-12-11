@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-image
+matplotlib
+pandas
+bm3d
+pystac-client
+requests
+rasterio
